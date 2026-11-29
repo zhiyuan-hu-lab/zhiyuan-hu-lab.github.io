@@ -22,6 +22,19 @@ Embryonic development and cancer progression are deeply interconnected. Tumour c
   link="contact"
 %}
 
+{% capture group_photo_caption %}
+<small>Hu Lab · Wuhan University · 2026</small><br>
+[Meet the team →]({{ "/team/" | relative_url }})
+{% endcapture %}
+
+{%
+  include figure.html
+  image="images/home/hu-lab-group.jpg"
+  width="100%"
+  alt="Hu Lab group photo"
+  caption=group_photo_caption
+%}
+
 {% include section.html %}
 
 ## Highlights
