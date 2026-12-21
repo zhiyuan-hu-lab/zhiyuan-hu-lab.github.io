@@ -109,3 +109,23 @@ We develop low-input methylome technologies for samples that are challenging to 
   title="Low-input methylome methods"
   text=text
 %}
+
+{% if site.posts.size > 0 %}
+
+{% include section.html %}
+
+## Latest news / 最新动态
+
+<ul>
+  {% for news_post in site.posts limit:3 %}
+    <li>
+      <time datetime="{{ news_post.date | date_to_xmlschema }}">{{ news_post.date | date: "%d %b %Y" }}</time>
+      &mdash;
+      <a href="{{ news_post.url | relative_url }}">{{ news_post.title | xml_escape }}</a>
+    </li>
+  {% endfor %}
+</ul>
+
+{% include button.html link="/blog/" text="All news / 全部新闻" icon="fa-solid fa-arrow-right" %}
+
+{% endif %}

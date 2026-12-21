@@ -12,16 +12,16 @@
   <div class="post-excerpt">
     {% assign url = post.url | relative_url | uri_escape %}
     {% assign title = post.title %}
-    {% assign image = post.image | relative_url | uri_escape %}
+    {% assign image = post.image | default: "" | strip %}
 
-    {% if image %}
+    {% if image != "" %}
       <a
         href="{{ url }}"
         class="post-excerpt-image"
         aria-label="{{ title | default: "excerpt link" | regex_strip }}"
       >
         <img
-          src="{{ image }}"
+          src="{{ image | relative_url | uri_escape }}"
           alt="{{ title | default: "excerpt image" | regex_strip }}"
           loading="lazy"
           {% include fallback.html %}
@@ -51,7 +51,7 @@
         | strip_newlines
         | regex_strip
       %}
-      <p data-search="{{ search }}">
+      <p data-search="{{ search | xml_escape }}">
         {{ excerpt }}
       </p>
     </div>
