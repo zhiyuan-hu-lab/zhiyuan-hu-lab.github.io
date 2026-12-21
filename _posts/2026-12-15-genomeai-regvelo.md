@@ -16,6 +16,8 @@ RegVelo 将基因调控网络与单细胞动态建模相结合，用于预测基
 
 报告后，与会嘉宾围绕模型的适用范围、基因扰动预测及潜在应用进行了交流讨论。
 
+微信公众号总结：[“基因组与AI：一作面对面”第四十七期总结](https://mp.weixin.qq.com/s/oEp6tYevxM9JHh4xIchtEg?scene=1)。
+
 ## 相关资源
 
 - [阅读论文：RegVelo: Gene-regulatory-informed dynamics of single cells](https://doi.org/10.1016/j.cell.2026.04.022)
